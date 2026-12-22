@@ -50,7 +50,7 @@ comparison.
 - Causal origin-step observation-dynamics residual.
 - Residual weight 0.3 after a 500-step linear warm-up.
 - Innovation L2 and variance-floor penalties, each weight `1e-3`.
-- Fixed learning rate `1e-3`, 20-epoch budget, and validation patience 5.
+- Fixed learning rate `1e-3`.
 - Long-term effective batch size 16, using gradient accumulation for high-channel datasets.
 - AdamW weight decay `1e-4`.
 
