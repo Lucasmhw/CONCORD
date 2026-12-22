@@ -24,7 +24,7 @@ model:
   max_lookback: 96
 
 optim:
-  epochs: 30
+  epochs: 50
   batch_size: 2
   accumulation_steps: 16
   early_stopping_patience: 5
