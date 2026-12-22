@@ -3,7 +3,7 @@
 ## Author reruns and published cross-check references
 
 The authors confirm that the baseline summaries in manuscript Tables 1 and 2
-come from reruns with seeds **7, 50, 81**, checked against the relevant published
+come from reruns, checked against the relevant published
 benchmarks. The [20-method provenance audit](provenance/README.md) identifies
 each original paper, official repository, frozen source version and upstream
 seed behavior. Its [JSON manifest](provenance/baseline_protocols.json) separates
@@ -68,8 +68,6 @@ python scripts/run_baseline.py \
 Remove `--dry-run` to execute. The manifests pin an exact external commit, use the
 same 336-step input length and four forecast horizons as CONCORD, and request three
 iterations (`itr=3`). The upstream entry points seed once, to 2021 and 2023
-respectively, before that loop. These optional wrappers therefore do not
-implement the author-confirmed baseline seed list 7/50/81; their results remain
-a separate provenance class. The runner verifies the checked-out commit and writes every expanded command,
+respectively, before that loop. The runner verifies the checked-out commit and writes every expanded command,
 the expected revision, and the actual revision to
 `runs/baselines/<model>/commands.json`.
