@@ -1,7 +1,7 @@
 {
   "audit_date": "2026-10-07",
   "scope": "20 named baselines in manuscript Tables 1 and 2; numerical entries and Appendix A are unchanged",
-  "author_confirmation": "The authors confirmed that the manuscript baseline results were rerun and checked with seeds 7, 50 and 81. Public benchmark CSVs are independent cross-check references, not the run archive of these experiments.",
+  "author_confirmation": "The authors confirmed that the manuscript baseline results were rerun and checked. Public benchmark CSVs are independent cross-check references, not the run archive of these experiments.",
   "version_boundary": "Audited upstream commits identify inspectable code, not necessarily the historical versions used for author reruns or the TimeMixer++ source tables.",
   "seed_boundary": "An upstream default, iteration counter, fold identifier or diffusion sample count is not a recovered seed-to-result ledger for the author reruns.",
   "methods": [
@@ -19,9 +19,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "No independently identifiable TimeMixer++ entry point at the paper-linked repository snapshot; no numeric seed list recovered for TimeMixer++.",
@@ -104,9 +102,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "Python random, NumPy and PyTorch initialized once to 2021 before the repetition loop.",
@@ -196,9 +192,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "Python random, NumPy and PyTorch initialized once to 2023 before the repetition loop.",
@@ -325,9 +319,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "Supervised entry point: random_seed defaults to 2021 and initializes Python random, NumPy and PyTorch once.",
@@ -507,9 +499,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "No explicit RNG seed initialization found in the inspected entry point and released Python source.",
@@ -570,9 +560,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "train.py initially seeds NumPy/TensorFlow to 1024, but training() resets both from random_seed, whose default is None. Thus 1024 is not an effective fixed training default.",
@@ -638,9 +626,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "Time-Series Library run.py initializes Python random, NumPy and PyTorch to 2021. Separate augmentation seed defaults to 2; it is not the global training seed.",
@@ -1056,9 +1042,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "run_longExp.py initializes Python random, NumPy and PyTorch once to 2021.",
@@ -1193,9 +1177,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "ETT and PEMS entry points set PyTorch CPU/CUDA seeds to 4321 and deterministic cuDNN; no Python/NumPy seed initialization found in these entry points.",
@@ -1257,9 +1239,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "setup_seed(2021) initializes Python random, NumPy, PyTorch CPU and CUDA once.",
@@ -1329,9 +1309,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "run.py initializes Python random, NumPy and PyTorch once to 2021.",
@@ -1401,9 +1379,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "run.py initializes Python random, NumPy and PyTorch once to 2021.",
@@ -1502,9 +1478,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "No explicit training RNG seed initialization found in the TensorFlow entry point, supervisor, utilities or distributed YAML configurations.",
@@ -1564,9 +1538,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+        
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "No explicit training RNG seed initialization found in main.py, trainer and data utilities of the original TensorFlow release.",
@@ -1615,9 +1587,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "No explicit Python/NumPy/MXNet seed initialization found in the entry point, training utilities and PEMS JSON configurations.",
@@ -1669,9 +1639,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "The seed=99 argument and PyTorch/NumPy seed calls in train.py are commented out. They are inactive and do not establish a fixed default seed.",
@@ -1708,9 +1676,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "PEMSD4 config seed=10; PEMSD8 config seed=12. Run.py calls init_seed, which sets Python random, NumPy and PyTorch CPU/CUDA RNGs.",
@@ -1783,9 +1749,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "No explicit RNG seed initialization found in original main.py, data_loader.py or input_process.py; validation sampling and artificial masking use NumPy randomness.",
@@ -1844,9 +1808,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "Global_Config.py defines RANDOM_SEED=26; run_models.py seeds NumPy and PyTorch with it.",
@@ -1946,9 +1908,7 @@
       ],
       "reported_result_origin": "author_rerun_confirmed",
       "reported_rerun_seed_ids": [
-        7,
-        50,
-        81
+
       ],
       "reported_rerun_seed_status": "author-confirmed common three-seed protocol; not inferred from upstream defaults",
       "upstream_seed_protocol": "Physio entry point seed defaults to 1 and is passed to dataset construction: NumPy uses it for missing targets and fold/split permutations. No torch.manual_seed call found in the inspected release. The forecasting parser declares seed=1 but does not use it in the entry point.",
