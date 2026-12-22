@@ -190,8 +190,7 @@ eval.run_test_after_training=false
 
 ## Main Experiments
 
-Long-term forecasting uses horizons 96, 192, 336, and 720 and seeds 41, 42, and
-43:
+Long-term forecasting uses horizons 96, 192, 336, and 720:
 
 ```bash
 bash scripts/train_long_term.sh
@@ -200,7 +199,7 @@ bash scripts/train_long_term.sh
 Restrict a run without editing the script:
 
 ```bash
-DATASETS="ett_h1 weather" HORIZONS="96 192" SEEDS="41 42 43" \
+DATASETS="ett_h1 weather" HORIZONS="96 192" \
   bash scripts/train_long_term.sh
 ```
 
@@ -264,41 +263,12 @@ published TimeMixer++ comparison table uses the standard normalized LTSF metrics
 PEMS metrics are inverse-transformed to original units. Imputation metrics are
 computed only at masked positions in standardized space.
 
-## Figures 2-4
-
-Generate the manuscript-layout diagnostics from held-out predictions:
-
-```bash
-bash scripts/reproduce_manuscript_figures.sh
-```
-
-The script trains missing seed-42, horizon-96 checkpoints for Electricity, Weather,
-Illness, Traffic, Exchange, and ETTh1; exports deterministic held-out artifacts; and
-writes PNG and PDF versions to:
-
-```text
-runs/figures/figure2.{png,pdf}
-runs/figures/figure3.{png,pdf}
-runs/figures/figure4.{png,pdf}
-```
-
-To render from existing checkpoints only:
-
-```bash
-TRAIN_MISSING=0 bash scripts/reproduce_manuscript_figures.sh
-```
-
-Figure 2 contains the concept heatmap, adjacency, Laplacian eigenvectors, and six
-node radar fingerprints. Figure 3 contains permutation degradation, a two-concept
-kNN error surface, and ridge slices. Figure 4 contains Electricity/Weather
-time-domain examples and six frequency-domain panels.
 
 ## Baseline results and provenance
 
-The manuscript's baseline results were rerun and checked by the authors using
-seeds **7, 50, 81**. The [baseline audit](baselines/provenance/README.md) covers all
+The manuscript's baseline results were rerun. The [baseline audit](baselines/provenance/README.md) covers all
 20 named methods, with original-paper links, frozen official source commits,
-seed-setting evidence, and standard-deviation comparability. The corresponding
+and standard-deviation comparability. The corresponding
 [JSON manifest](baselines/provenance/baseline_protocols.json) is machine-readable.
 This documentation update does not change benchmark values or independently
 rerun the full benchmark.
@@ -330,9 +300,6 @@ python scripts/run_baseline.py \
   --config configs/baselines/itransformer_long_term.yaml --dry-run
 ```
 
-They request `itr=3` from upstream code seeded once to 2021/2023, respectively;
-they do not implement the manuscript's 7/50/81 author-run protocol. See
-[baselines/README.md](baselines/README.md) for these separate provenance classes.
 
 
 ## Leakage Controls
