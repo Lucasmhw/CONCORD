@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SEEDS=${SEEDS:-"41 42 43"}
 HORIZONS=${HORIZONS:-"96 192 336 720"}
 DATASETS=${DATASETS:-"electricity traffic weather exchange solar ett_h1 ett_h2 ett_m1 ett_m2"}
 
