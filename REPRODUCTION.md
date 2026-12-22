@@ -89,7 +89,7 @@ comparison.
 
 - Treat `baselines/timemixerpp_published_results.csv` as a transcription of
   published point estimates, not local output.
-- Distinguish the author-confirmed baseline reruns (seeds 7/50/81) from the
+- Distinguish the author-confirmed baseline reruns from the
   TimeMixer++ source-table transcriptions. Cite the latter only for the public
   reference values, including Appendix A's baseline horizon entries.
 - Consult `baselines/provenance/README.md` and `baseline_protocols.json` for all
