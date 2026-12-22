@@ -12,7 +12,7 @@ data:
   imputation_eval_origin_batch_size: 16
 
 optim:
-  epochs: 15
+  epochs: 60
   batch_size: 1
   accumulation_steps: 4
   early_stopping_patience: 4
