@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SEEDS=${SEEDS:-"41 42 43"}
 MASK_RATIOS=${MASK_RATIOS:-"0.125 0.25 0.375 0.5"}
 DATASETS=${DATASETS:-"ett_h1 ett_h2 ett_m1 ett_m2 electricity weather"}
 
