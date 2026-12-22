@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SEED=${SEED:-42}
 HORIZON=${HORIZON:-96}
 TRAIN_MISSING=${TRAIN_MISSING:-1}
 ARTIFACT_DIR=${ARTIFACT_DIR:-runs/figure_artifacts}
