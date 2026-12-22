@@ -18,8 +18,7 @@ Three sources have different roles:
    archive of the author reruns. A matching mean does not prove a matching seed,
    run protocol or standard deviation.
 
-The authors explicitly confirmed a common baseline rerun seed list **7, 50, 81**
-(three training runs). This author-confirmed protocol is recorded separately
+The authors explicitly confirmed a common baseline rerun. This author-confirmed protocol is recorded separately
 from **upstream code defaults** below. It is not inferred from public benchmark
 tables and is not an independent execution audit of the author runs. Hard-coded
 upstream seeds must be overridden in an adapted rerun implementation; merely
@@ -272,7 +271,4 @@ data-loader and split seeds (or the actual RNG-state/repetition policy); dataset
 version/splits, normalization, lookback/horizon or imputation masking/information
 set; checkpoint selection; individual run metrics and the aggregation formula
 (including SD denominator). No such record is reconstructed from a table mean.
-The JSON records author-confirmed seeds `[7, 50, 81]` for every displayed baseline
-family, separately from the versioned upstream seed findings. The audit does not
-assert that the public upstream snapshots, without the author-side adaptations,
-automatically reproduce the manuscript tables.
+
