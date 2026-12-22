@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SEEDS=${SEEDS:-"41 42 43"}
 
 for ds in PEMS03 PEMS04 PEMS07 PEMS08; do
   case "${ds}" in
